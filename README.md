@@ -1,76 +1,14 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,50:2563eb,100:38bdf8&height=200&section=header&text=Nur-A-Alam&fontSize=44&fontColor=ffffff&fontAlignY=32&desc=AI%2FML%20Engineer%20%C2%B7%20Data%20Scientist&descAlignY=52&descSize=20&animation=twinkling"/>
+# Nur A Alam | GitHub Portfolio Reference
 
-<p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&random=false&width=650&lines=Building+LLM+Systems+%26+RAG+Pipelines;LLM+Evaluation%2C+Safety+%26+AI+Agents;MLOps+from+Data+Pipelines+to+Deployment;MSc+AI+%40+LUMS+%7C+3%2B+yrs+Production+ML" alt="Typing SVG" /></a>
-</p>
+This repository contains an earlier GitHub profile presentation experiment and generated profile graphics. It is **not an active client project**, and its previous README included an unrelated copied profile template with claims that do not describe the repository owner. Those claims have been removed.
 
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=NurMithu&label=Profile%20Views&color=2563EB&style=for-the-badge" alt="Profile Views"/>
-<img src="https://img.shields.io/badge/GitHub%20Stars-1%2B-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Stars"/>
+For current professional information and selected, documented work, use:
 
-</p>
+- **Portfolio:** https://nur-alam-analytics.github.io/
+- **GitHub repositories:** https://github.com/nur-alam-analytics
+- **LinkedIn:** https://www.linkedin.com/in/nur-a-alam-a5b293453/
+- **Email:** zarictg@gmail.com
 
-<br/>
+Current focus: e-commerce analytics, customer intelligence, retention, customer lifetime value, demand forecasting, marketing performance and SQL-based business analytics.
 
-<h2>👋 About Me</h2>
-
-AI/ML Engineer and Machine Learning enthusiast passionate about building intelligent systems powered by Artificial Intelligence, Computer Vision, and Generative AI. I enjoy developing end-to-end AI solutions—from data collection and model training to deployment, monitoring, and real-world applications.
-
-- 🚀 Currently building innovative AI-powered applications and open-source projects.
-- 🤖 Interested in **Large Language Models (LLMs)**, **Retrieval-Augmented Generation (RAG)**, **AI Agents**, and **Computer Vision**.
-- 🧠 Exploring **Deep Learning**, **MLOps**, **Model Evaluation**, and scalable AI systems.
-- 💻 Experienced with **Python**, **PyTorch**, **TensorFlow**, **OpenCV**, **FastAPI**, and modern AI frameworks.
-- 📚 Continuously learning and experimenting with the latest advancements in Artificial Intelligence and Machine Learning.
-- 💬 Ask me about **Python**, **Machine Learning**, **Deep Learning**, **Computer Vision**, **LLMs**, **RAG**, and **AI Development**.
-- 📫 Reach me at **zarictg@gmail.com**
-- ⚡ Fun fact: I love building AI projects that solve real-world problems and contributing to open-source.
-
-<br/>
-
-<h2 align="center">🛠️ Languages & Tools</h2>
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=py,cpp,ts,js,bash,pytorch,tensorflow,sklearn,fastapi,flask,docker,kubernetes,aws,gcp,git,githubactions,postgres,mongodb,redis,vercel&perline=10" alt="Tech Stack"/>
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/AWS%20Bedrock-232F3E?style=flat-square&logo=amazonaws&logoColor=FF9900"/>
-<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Anthropic%20Claude-D97757?style=flat-square&logo=anthropic&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white"/>
-<img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white"/>
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
-<img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/DVC-13ADC7?style=flat-square&logo=dvc&logoColor=white"/>
-<img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white"/>
-<img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white"/>
-</p>
-
-
-
-<br/>
-
-<div align="center">
-  <img src="https://github.com/NurMithu/NurMithu/blob/output/github-snake-dark.svg" alt="snake gif">
-</div>
-
-<br/>
-
-<h2 align="center">🤝 Connect With Me</h2>
-
-<p align="center">
-<a href="https://www.linkedin.com/in/nur-a-alam-b8935a215/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>&nbsp;
-<a href="mailto:zarictg@gmail.com" target="_blank">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-</a>&nbsp;
-</a>
-</p>
-
-<br/>
-
-<p align="center"><i>⭐️ From <a href="https://github.com/NurMithu">Nur-A-Alam</a>. Every result stated against a baseline.</i></p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,50:2563eb,100:38bdf8&height=100&section=footer"/>
+Project results are portfolio evidence, not paid client outcomes. Each active project repository documents its dataset, evaluation method and limitations.
